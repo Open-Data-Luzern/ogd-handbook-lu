@@ -10,7 +10,7 @@ import { themes as prismThemes } from "prism-react-renderer";
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: "Open Government Data Handbuch - Kanton Zürich",
+  title: "Open Government Data Handbuch - Kanton Luzern",
   tagline: "Dinosaurs are cool",
   favicon: "img/favicon.svg",
 
@@ -20,14 +20,14 @@ const config = {
   },
 
   // Set the production url of your site here
-  url: "https://openZH.github.io",
+  url: "https://open-data-luzern.github.io",
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: "/ogd-handbook/",
+  baseUrl: "/ogd-handbook-lu/",
 
   // GitHub pages deployment config.
-  organizationName: "openZH",
-  projectName: "ogd-handbook",
+  organizationName: "open-data-luzern",
+  projectName: "ogd-handbook-lu",
 
   onBrokenLinks: "throw",
 
@@ -110,9 +110,9 @@ const config = {
         respectPrefersColorScheme: false,
       },
       navbar: {
-        title: "Kanton Zürich",
+        title: "Kanton Luzern",
         logo: {
-          alt: "Kanton Zürich",
+          alt: "Kanton Luzern",
           src: "img/logo.svg",
         },
         items: [
@@ -121,7 +121,7 @@ const config = {
             position: "right",
           },
           {
-            href: "https://github.com/openZH/ogd-handbook",
+            href: "https://github.com/open-data-luzern/ogd-handbook-lu",
             label: "GitHub",
             position: "right",
           },
